@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صفحة الهبوط - روابطك في مكان واحد</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js" type="module"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Tajawal', sans-serif;
+        background: linear-gradient(135deg, #ff6b81, #ffb347);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    header {
+        padding: 60px 20px 40px;
+        animation: fadeInDown 1.2s ease;
+    }
+    header h1 {
+        font-size: 3rem;
+        margin-bottom: 15px;
+    }
+    header p {
+        font-size: 1.3rem;
+        line-height: 1.8;
+        max-width: 700px;
+        margin: auto;
+    }
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 40px auto;
+        max-width: 1000px;
+    }
+    .feature {
+        background: rgba(255, 255, 255, 0.1);
+        margin: 15px;
+        padding: 25px;
+        border-radius: 20px;
+        width: 250px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+        animation: fadeInUp 1s ease forwards;
+    }
+    .feature:hover {
+        transform: translateY(-10px);
+    }
+    .feature ion-icon {
+        font-size: 3rem;
+        color: white;
+        margin-bottom: 10px;
+    }
+    .feature h3 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+    .feature p {
+        font-size: 1rem;
+        color: #f1f1f1;
+    }
+    .start-btn {
+        display: inline-block;
+        padding: 15px 40px;
+        background: white;
+        color: #ff6b81;
+        font-size: 1.3rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        transition: all 0.3s ease;
+        animation: pulse 2s infinite;
+        margin-top:1em ;
+    }
+    .start-btn:hover {
+        background: #ff4757;
+        color: white;
+        transform: scale(1.05);
+    }
+    footer {
+        margin-top: 50px;
+        padding: 20px;
+        font-size: 0.9rem;
+        color: #eee;
+        background: rgba(0,0,0,0.2);
+    }
+    /* Animations */
+    @keyframes fadeInDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🌟 روابطك في مكان واحد</h1>
+    <p>أنشئ صفحتك الشخصية الأنيقة واجمع جميع روابط مواقع التواصل الخاصة بك في رابط واحد فقط لتسهيل التواصل معك.</p>
+<a href="register.php" class="start-btn">🚀 ابدأ الآن</a>
+</header>
+
+<section class="features">
+    <div class="feature">
+        <ion-icon name="link-outline"></ion-icon>
+        <h3>كل الروابط</h3>
+        <p>ضع جميع روابط مواقعك في صفحة واحدة أنيقة وسهلة الاستخدام.</p>
+    </div>
+    <div class="feature">
+        <ion-icon name="phone-portrait-outline"></ion-icon>
+        <h3>تصميم متجاوب</h3>
+        <p>صفحتك ستبدو رائعة على الهاتف، التابلت والحاسوب.</p>
+    </div>
+    <div class="feature">
+        <ion-icon name="color-palette-outline"></ion-icon>
+        <h3>تصميم جذاب</h3>
+        <p>اختر من بين ألوان وخلفيات عصرية تناسب شخصيتك.</p>
+    </div>
+    <div class="feature">
+        <ion-icon name="share-social-outline"></ion-icon>
+        <h3>سهولة المشاركة</h3>
+        <p>شارك رابطك مع الأصدقاء أو على مواقع التواصل بضغطة زر.</p>
+    </div>
+</section>
+
+<a href="register.php" class="start-btn">🚀 ابدأ الآن</a>
+
+<footer>
+    صفحة شخصية © 2025 - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
